@@ -12,18 +12,18 @@
 <title>متابعة - مستر طارق داود</title>
 <style>
 *{box-sizing:border-box}body{margin:0;font-family:system-ui,"Segoe UI",Tahoma,sans-serif;background:#eef2f7;color:#16222f}
-header{background:#14365d;color:#fff;padding:16px 16px 14px;text-align:center}header h1{margin:0;font-size:19px}header p{margin:4px 0 0;font-size:13px;opacity:.85}
+header{background:#14365d;color:#fff;padding:16px 16px 14px;text-align:center}header h1{margin:0;font-size:22px;font-weight:800}header p{margin:4px 0 0;font-size:15px;opacity:.85}
 main{max-width:480px;margin:0 auto;padding:14px}.card{background:#fff;border-radius:14px;padding:16px;margin-bottom:12px;box-shadow:0 1px 4px #0001}
-label{display:block;font-size:14px;margin:10px 0 4px}input{width:100%;font-size:18px;padding:12px;border:1px solid #c5d0dd;border-radius:10px;direction:ltr;text-align:center}
-button{width:100%;font-size:17px;padding:13px;border:0;border-radius:10px;background:#1f7a4d;color:#fff;margin-top:14px;font-weight:600}button.alt{background:#14365d}button.ghost{background:#e4eaf2;color:#14365d}
-.err{color:#b3261e;font-size:14px;margin-top:10px;min-height:18px}.hint{font-size:13px;color:#51606f;line-height:1.7}
-.item{border-bottom:1px solid #e6ebf1;padding:10px 0}.item:last-child{border:0}.item b{display:block;font-size:15px}.item span{font-size:15px}.item small{display:block;color:#7a8794;margin-top:3px;font-size:12px}
-.pill{display:inline-block;background:#e3f4ea;color:#1f7a4d;border-radius:20px;padding:3px 10px;font-size:13px}.pill.off{background:#fdeaea;color:#b3261e}
+label{display:block;font-size:16px;font-weight:700;margin:10px 0 4px}input{width:100%;font-size:20px;padding:12px;border:1px solid #c5d0dd;border-radius:10px;direction:ltr;text-align:center}
+button{width:100%;font-size:19px;padding:13px;border:0;border-radius:10px;background:#1f7a4d;color:#fff;margin-top:14px;font-weight:800}button.alt{background:#14365d}button.ghost{background:#e4eaf2;color:#14365d}
+.err{color:#b3261e;font-size:16px;margin-top:10px;min-height:18px}.hint{font-size:15px;color:#51606f;line-height:1.7}
+.item{border-bottom:1px solid #e6ebf1;padding:10px 0}.item:last-child{border:0}.item b{display:block;font-size:17px;font-weight:800}.item span{font-size:17px}.item small{display:block;color:#7a8794;margin-top:3px;font-size:14px}
+.pill{display:inline-block;background:#e3f4ea;color:#1f7a4d;border-radius:20px;padding:3px 10px;font-size:15px;font-weight:700}.pill.off{background:#fdeaea;color:#b3261e}
 .hide{display:none}.empty{text-align:center;color:#7a8794;padding:18px 0}
 </style>
 </head>
 <body>
-<header><h1>متابعة أولياء الأمور</h1><p>منصة مستر طارق داود</p></header>
+<header><h1>متابعة أولياء الأمور</h1><p>منصة مستر طارق داود</p><p dir="ltr">01005445395</p></header>
 <main>
 <section id="login" class="card hide">
  <div class="hint">ادخل رقم تليفونك (أو رقم الطالب المسجّل عند المستر) والكود اللي المستر أعطاه لك.</div>
@@ -32,13 +32,13 @@ button{width:100%;font-size:17px;padding:13px;border:0;border-radius:10px;backgr
  <button id="go">دخول</button><div class="err" id="lerr"></div>
 </section>
 <section id="home" class="hide">
- <div class="card"><div style="font-size:13px;color:#51606f">ابنك / ابنتك</div><div id="kid" style="font-size:20px;font-weight:700;margin-top:2px"></div>
+ <div class="card"><div style="font-size:15px;font-weight:700;color:#51606f">ابنك / ابنتك</div><div id="kid" style="font-size:23px;font-weight:800;margin-top:2px"></div>
   <div style="margin-top:10px">الإشعارات على الموبايل: <span id="pstate" class="pill off">مقفولة</span></div>
   <button id="pbtn" class="alt">فعّل الإشعارات</button>
   <div class="hint" id="phint" style="margin-top:8px"></div></div>
  <div id="ios" class="card hide hint"><b>للآيفون:</b> اضغط زر المشاركة <b>⬆︎</b> في سفاري، ثم «إضافة إلى الشاشة الرئيسية»، وافتح التطبيق من الأيقونة، وبعدها فعّل الإشعارات.</div>
  <button id="install" class="ghost hide">ثبّت التطبيق على الموبايل</button>
- <div class="card"><b style="font-size:16px">آخر الإشعارات</b><div id="list"></div></div>
+ <div class="card"><b style="font-size:19px;font-weight:800">آخر الإشعارات</b><div id="list"></div></div>
  <button id="out" class="ghost">تسجيل خروج</button>
 </section>
 </main>
