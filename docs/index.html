@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#14365d">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAIAAADdvvtQAAAEKklEQVR4nO3cMW4TSxzHcQfR0SAEPeIQcIFXc4O8iyBRIHERjkDNBbgEokdCr6F/xaLEYBMc/9Y7/5n5fErHsdez351Zx1lfPX15vYNzPWi9AfRNQEQERERARAREREBEBEREQEQERERARAREREBEBEREQEQERERARAREREBEBEREQEQERERARAREREBEBEREQEQERERARAREREBEBEREQEQett4A/uLRP/8d3vjj0+Ott+MPBFTU0W4Of9q8JAGVc3c6R+/cMCPnQLXcq57wt1YhoEKSDlo1JKAq8gKaNCSgEtba99s3JKD21t3rGzfkXditb58/nHjPZ6/+veiWdORq5m+qP72YuyU9XWjC2OyN/Ywz0FrdHD7ghDPTRAGt3s0dTzFPSVMsYRukc9RfM7roCe82q9jgM1CrdPaffezZaNiA2qazb+yMBgyoTjr7Rs1otD8k1qznRvHNO8M4M1Av+2awqWiQGaiXem50t8F/MkJAne6Mb58/XO6d9mZ/ie4+oE7rWXS98Yu+AxpgB/Su44DGqOfr+4+rP+aW/yLda0Bj1DOALgMarJ51J6GNr9DoL6DB6lms1dD21/d0FtCQ9SzyhppcHdZTQAPXs0gaanVtYU8BzeC8hhpemdrNP5QNP/385vmb16fcrfm18X0ENFs9i+UDV9/OQaROK0d1cA405/Sz6+SFdxAQlVUPqIuj8HLqv/zqAVFc6YDqH38bKD4IpQOivroBFT/ytlR5KOoGRBeKBlT5mGui7IAUDYheCIiIgIhUDKjset9WzWGpGBAdERARAREREJFyAdU8VSyi4OCUC4i+CIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIhIrYAKfo1tNdWGqFZAdKdQQNWOrbJKDVShgOhRlYBKHVX11RmuEgHVGY6OFBm0EgHRr/YBFTmSelRh6NoHRNcaB1ThGOpa8wFsGVDzFz+GtsNoCSPSLCDTz4oaDmabgNSzulZDagkj0iAg08+FNBlYMxCRrQMy/VzU9sN79fTl9cZPyUgsYUQERORh6w0o6su777/d8uLtkyZbUpxzoF8cdnNISfssYbdOqef0u01CQD/dKwsN3RDQbndWEBpaCOj8FDS0E1AYgYZmD4iQgIhMHdAqC9Dkq9jUAZETEBEBEREQEQERmTqgVT5Xn/zD+akDIicgIrMHFC5Ak69fOwHtggjUsxPQ4owU1LMQ0E/3CkI9NwR068Qs1LPPVRnHuaznRAIiYgkjIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIi8j/H1hnrzD4ptAAAAABJRU5ErkJggg==">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAIAAADdvvtQAAAEKklEQVR4nO3cMW4TSxzHcQfR0SAEPeIQcIFXc4O8iyBRIHERjkDNBbgEokdCr6F/xaLEYBMc/9Y7/5n5fErHsdez351Zx1lfPX15vYNzPWi9AfRNQEQERERARAREREBEBEREQEQERERARAREREBEBEREQEQERERARAREREBEBEREQEQERERARAREREBEBEREQEQERERARAREREBEBEREQEQett4A/uLRP/8d3vjj0+Ott+MPBFTU0W4Of9q8JAGVc3c6R+/cMCPnQLXcq57wt1YhoEKSDlo1JKAq8gKaNCSgEtba99s3JKD21t3rGzfkXditb58/nHjPZ6/+veiWdORq5m+qP72YuyU9XWjC2OyN/Ywz0FrdHD7ghDPTRAGt3s0dTzFPSVMsYRukc9RfM7roCe82q9jgM1CrdPaffezZaNiA2qazb+yMBgyoTjr7Rs1otD8k1qznRvHNO8M4M1Av+2awqWiQGaiXem50t8F/MkJAne6Mb58/XO6d9mZ/ie4+oE7rWXS98Yu+AxpgB/Su44DGqOfr+4+rP+aW/yLda0Bj1DOALgMarJ51J6GNr9DoL6DB6lms1dD21/d0FtCQ9SzyhppcHdZTQAPXs0gaanVtYU8BzeC8hhpemdrNP5QNP/385vmb16fcrfm18X0ENFs9i+UDV9/OQaROK0d1cA405/Sz6+SFdxAQlVUPqIuj8HLqv/zqAVFc6YDqH38bKD4IpQOivroBFT/ytlR5KOoGRBeKBlT5mGui7IAUDYheCIiIgIhUDKjset9WzWGpGBAdERARAREREJFyAdU8VSyi4OCUC4i+CIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIhIrYAKfo1tNdWGqFZAdKdQQNWOrbJKDVShgOhRlYBKHVX11RmuEgHVGY6OFBm0EgHRr/YBFTmSelRh6NoHRNcaB1ThGOpa8wFsGVDzFz+GtsNoCSPSLCDTz4oaDmabgNSzulZDagkj0iAg08+FNBlYMxCRrQMy/VzU9sN79fTl9cZPyUgsYUQERORh6w0o6su777/d8uLtkyZbUpxzoF8cdnNISfssYbdOqef0u01CQD/dKwsN3RDQbndWEBpaCOj8FDS0E1AYgYZmD4iQgIhMHdAqC9Dkq9jUAZETEBEBEREQEQERmTqgVT5Xn/zD+akDIicgIrMHFC5Ak69fOwHtggjUsxPQ4owU1LMQ0E/3CkI9NwR068Qs1LPPVRnHuaznRAIiYgkjIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIi8j/H1hnrzD4ptAAAAABJRU5ErkJggg==">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="مستر طارق">
+<title>متابعة - مستر طارق داود</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,"Segoe UI",Tahoma,sans-serif;background:#eef2f7;color:#16222f}
+header{background:#14365d;color:#fff;padding:16px 16px 14px;text-align:center}header h1{margin:0;font-size:19px}header p{margin:4px 0 0;font-size:13px;opacity:.85}
+main{max-width:480px;margin:0 auto;padding:14px}.card{background:#fff;border-radius:14px;padding:16px;margin-bottom:12px;box-shadow:0 1px 4px #0001}
+label{display:block;font-size:14px;margin:10px 0 4px}input{width:100%;font-size:18px;padding:12px;border:1px solid #c5d0dd;border-radius:10px;direction:ltr;text-align:center}
+button{width:100%;font-size:17px;padding:13px;border:0;border-radius:10px;background:#1f7a4d;color:#fff;margin-top:14px;font-weight:600}button.alt{background:#14365d}button.ghost{background:#e4eaf2;color:#14365d}
+.err{color:#b3261e;font-size:14px;margin-top:10px;min-height:18px}.hint{font-size:13px;color:#51606f;line-height:1.7}
+.item{border-bottom:1px solid #e6ebf1;padding:10px 0}.item:last-child{border:0}.item b{display:block;font-size:15px}.item span{font-size:15px}.item small{display:block;color:#7a8794;margin-top:3px;font-size:12px}
+.pill{display:inline-block;background:#e3f4ea;color:#1f7a4d;border-radius:20px;padding:3px 10px;font-size:13px}.pill.off{background:#fdeaea;color:#b3261e}
+.hide{display:none}.empty{text-align:center;color:#7a8794;padding:18px 0}
+</style>
+</head>
+<body>
+<header><h1>متابعة أولياء الأمور</h1><p>منصة مستر طارق داود</p></header>
+<main>
+<section id="login" class="card hide">
+ <div class="hint">ادخل رقم تليفونك (أو رقم الطالب المسجّل عند المستر) والكود اللي المستر أعطاه لك.</div>
+ <label>رقم التليفون</label><input id="phone" inputmode="numeric" autocomplete="tel" placeholder="01xxxxxxxxx">
+ <label>كود الدخول</label><input id="code" inputmode="numeric" placeholder="8 أرقام">
+ <button id="go">دخول</button><div class="err" id="lerr"></div>
+</section>
+<section id="home" class="hide">
+ <div class="card"><div style="font-size:13px;color:#51606f">ابنك / ابنتك</div><div id="kid" style="font-size:20px;font-weight:700;margin-top:2px"></div>
+  <div style="margin-top:10px">الإشعارات على الموبايل: <span id="pstate" class="pill off">مقفولة</span></div>
+  <button id="pbtn" class="alt">فعّل الإشعارات</button>
+  <div class="hint" id="phint" style="margin-top:8px"></div></div>
+ <div id="ios" class="card hide hint"><b>للآيفون:</b> اضغط زر المشاركة <b>⬆︎</b> في سفاري، ثم «إضافة إلى الشاشة الرئيسية»، وافتح التطبيق من الأيقونة، وبعدها فعّل الإشعارات.</div>
+ <button id="install" class="ghost hide">ثبّت التطبيق على الموبايل</button>
+ <div class="card"><b style="font-size:16px">آخر الإشعارات</b><div id="list"></div></div>
+ <button id="out" class="ghost">تسجيل خروج</button>
+</section>
+</main>
+<script>
+const API="https://script.google.com/macros/s/AKfycbyjAUdCHP3b7ivAEMs8jCTVB7p3sj09wE92NLUitl9FbO3wqELKnIMMi6F2WzQM3mrf/exec", VAPID="BJ_QOv55LWKkJch4m9cCu2HYu52MePRAVPbaiQ_MxZVygQUYw3SyEd0e0aisnNpAoF6E5ObgeLPQl8a2ZkAW6O4";
+const $=id=>document.getElementById(id);
+let token=localStorage.getItem("tk"), reg=null, deferred=null;
+const post=b=>fetch(API,{method:"POST",headers:{"Content-Type":"text/plain"},body:JSON.stringify(b)}).then(r=>r.json());
+const ios=/iphone|ipad|ipod/i.test(navigator.userAgent), standalone=matchMedia("(display-mode: standalone)").matches||navigator.standalone;
+function u8(b){const p="=".repeat((4-b.length%4)%4),s=(b+p).replace(/-/g,"+").replace(/_/g,"/"),r=atob(s);return Uint8Array.from([...r].map(c=>c.charCodeAt(0)))}
+function ar(s){return String(s).replace(/[٠-٩]/g,d=>"٠١٢٣٤٥٦٧٨٩".indexOf(d))}
+function show(w){$("login").classList.toggle("hide",w!=="login");$("home").classList.toggle("hide",w!=="home")}
+async function load(){
+ const r=await post({action:"me",token}).catch(()=>null);
+ if(!r){$("phint").textContent="مفيش إنترنت.";return}
+ if(!r.ok){localStorage.removeItem("tk");token=null;show("login");return}
+ show("home");$("kid").textContent=r.kids.map(k=>k.name).join(" ، ");
+ $("list").innerHTML=r.items.length?r.items.map(i=>`<div class="item"><b>${esc(i.title)}</b><span>${esc(i.body)}</span><small>${new Date(i.t).toLocaleString("ar-EG")}</small></div>`).join(""):'<div class="empty">لسه مفيش إشعارات</div>';
+ await pstate();
+}
+function esc(s){return String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
+async function pstate(){
+ const ok="serviceWorker"in navigator&&"PushManager"in window&&"Notification"in window;
+ $("ios").classList.toggle("hide",!(ios&&!standalone));
+ if(!ok){$("pbtn").classList.add("hide");$("phint").textContent=ios&&!standalone?"":"المتصفح ده مش بيدعم الإشعارات. جرّب Chrome.";return}
+ const sub=reg&&await reg.pushManager.getSubscription();
+ const on=sub&&Notification.permission==="granted";
+ $("pstate").textContent=on?"شغّالة":"مقفولة";$("pstate").className="pill"+(on?"":" off");
+ $("pbtn").classList.toggle("hide",!!on);
+ if(Notification.permission==="denied")$("phint").textContent="الإشعارات ممنوعة من إعدادات الموبايل. افتح إعدادات الموقع وفعّلها.";
+}
+$("go").onclick=async()=>{
+ $("lerr").textContent="";$("go").disabled=true;
+ try{const r=await post({action:"login",phone:ar($("phone").value),code:ar($("code").value)});
+  if(!r.ok){$("lerr").textContent=r.error||"حصل خطأ";return}
+  token=r.token;localStorage.setItem("tk",token);await load();
+ }catch(e){$("lerr").textContent="مفيش إنترنت أو الخدمة مش متاحة."}finally{$("go").disabled=false}
+};
+$("pbtn").onclick=async()=>{
+ try{
+  const p=await Notification.requestPermission();
+  if(p!=="granted"){await pstate();return}
+  let sub=await reg.pushManager.getSubscription();
+  if(!sub)sub=await reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:u8(VAPID)});
+  const r=await post({action:"sub",token,subscription:sub.toJSON()});
+  $("phint").textContent=r.ok?"تمام. هيجيلك إشعار فور تسجيل الحضور أو الدرجات أو المصاريف.":"حصل خطأ، جرّب تاني.";
+  await pstate();
+ }catch(e){$("phint").textContent="مقدرناش نفعّل الإشعارات: "+e.message}
+};
+$("out").onclick=async()=>{
+ const sub=reg&&await reg.pushManager.getSubscription();if(sub)await sub.unsubscribe();
+ await post({action:"logout",token}).catch(()=>{});localStorage.removeItem("tk");token=null;show("login");
+};
+addEventListener("beforeinstallprompt",e=>{e.preventDefault();deferred=e;if(!standalone)$("install").classList.remove("hide")});
+$("install").onclick=async()=>{if(deferred){deferred.prompt();await deferred.userChoice;deferred=null;$("install").classList.add("hide")}};
+(async()=>{
+ if("serviceWorker"in navigator){try{reg=await navigator.serviceWorker.register("sw.js")}catch(e){}}
+ token?load():show("login");
+})();
+navigator.serviceWorker&&navigator.serviceWorker.addEventListener("message",()=>token&&load());
+</script>
+</body>
+</html>
