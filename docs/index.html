@@ -27,8 +27,8 @@ button{font-family:Hamden,system-ui,sans-serif;width:100%;font-size:19px;padding
 <header><h1>متابعة أولياء الأمور</h1><p>منصة مستر طارق داود</p><p dir="ltr">01005445395</p></header>
 <main>
 <section id="login" class="card hide">
- <div class="hint">ادخل رقم تليفونك (أو رقم الطالب المسجّل عند المستر) والكود اللي المستر أعطاه لك.</div>
- <label>رقم التليفون</label><input id="phone" inputmode="numeric" autocomplete="tel" placeholder="01xxxxxxxxx">
+ <div class="hint" id="lhint">ادخل كود الطالب اللي المستر أعطاه لك.</div>
+ <label id="lphone" class="hide">رقم التليفون</label><input id="phone" class="hide" inputmode="numeric" autocomplete="tel" placeholder="01xxxxxxxxx">
  <label>كود الدخول</label><input id="code" inputmode="numeric" placeholder="8 أرقام">
  <button id="go">دخول</button><div class="err" id="lerr"></div>
 </section>
@@ -46,7 +46,7 @@ button{font-family:Hamden,system-ui,sans-serif;width:100%;font-size:19px;padding
 <script>
 const API="https://script.google.com/macros/s/AKfycbyjAUdCHP3b7ivAEMs8jCTVB7p3sj09wE92NLUitl9FbO3wqELKnIMMi6F2WzQM3mrf/exec", VAPID="BJ_QOv55LWKkJch4m9cCu2HYu52MePRAVPbaiQ_MxZVygQUYw3SyEd0e0aisnNpAoF6E5ObgeLPQl8a2ZkAW6O4";
 const $=id=>document.getElementById(id);
-let token=localStorage.getItem("tk"), reg=null, deferred=null;
+let token=localStorage.getItem("tk"), reg=null, deferred=null, MODE="code";
 const post=b=>fetch(API,{method:"POST",headers:{"Content-Type":"text/plain"},body:JSON.stringify(b)}).then(r=>r.json());
 const ios=/iphone|ipad|ipod/i.test(navigator.userAgent), standalone=matchMedia("(display-mode: standalone)").matches||navigator.standalone;
 function u8(b){const p="=".repeat((4-b.length%4)%4),s=(b+p).replace(/-/g,"+").replace(/_/g,"/"),r=atob(s);return Uint8Array.from([...r].map(c=>c.charCodeAt(0)))}
@@ -60,6 +60,7 @@ async function load(){
  $("list").innerHTML=r.items.length?r.items.map(i=>`<div class="item"><b>${esc(i.title)}</b><span>${esc(i.body)}</span><small>${new Date(i.t).toLocaleString("ar-EG")}</small></div>`).join(""):'<div class="empty">لسه مفيش إشعارات</div>';
  await pstate();
 }
+function applyMode(){const co=MODE!=="phone_code";$("lphone").classList.toggle("hide",co);$("phone").classList.toggle("hide",co);$("lhint").textContent=co?"ادخل كود الطالب اللي المستر أعطاه لك.":"ادخل رقم تليفونك (أو رقم الطالب المسجّل عند المستر) والكود اللي المستر أعطاه لك."}
 function esc(s){return String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
 async function pstate(){
  const ok="serviceWorker"in navigator&&"PushManager"in window&&"Notification"in window;
@@ -73,7 +74,7 @@ async function pstate(){
 }
 $("go").onclick=async()=>{
  $("lerr").textContent="";$("go").disabled=true;
- try{const r=await post({action:"login",phone:ar($("phone").value),code:ar($("code").value)});
+ try{const r=await post({action:"login",phone:MODE==="phone_code"?ar($("phone").value):"",code:ar($("code").value)});
   if(!r.ok){$("lerr").textContent=r.error||"حصل خطأ";return}
   token=r.token;localStorage.setItem("tk",token);await load();
  }catch(e){$("lerr").textContent="مفيش إنترنت أو الخدمة مش متاحة."}finally{$("go").disabled=false}
@@ -97,6 +98,7 @@ addEventListener("beforeinstallprompt",e=>{e.preventDefault();deferred=e;if(!sta
 $("install").onclick=async()=>{if(deferred){deferred.prompt();await deferred.userChoice;deferred=null;$("install").classList.add("hide")}};
 (async()=>{
  if("serviceWorker"in navigator){try{reg=await navigator.serviceWorker.register("sw.js")}catch(e){}}
+ try{const c=await post({action:"cfg"}); if(c&&c.mode)MODE=c.mode;}catch(e){} applyMode();
  token?load():show("login");
 })();
 navigator.serviceWorker&&navigator.serviceWorker.addEventListener("message",()=>token&&load());
